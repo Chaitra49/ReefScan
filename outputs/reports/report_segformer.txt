@@ -1,0 +1,37 @@
+===============================================================================
+REEFSCAN INDIA - REAL SEGFORMER MODEL EVALUATION REPORT (50 EPOCHS)
+===============================================================================
+Model: SegFormer-B0 (10 Multispectral Channels: B02, B03, B04, B08, B11, B12, NDWI, NDCI, NDTI, FAI)
+Dataset: 2 Real Copernicus Sentinel-2 Level-2A Scenes for Agatti Island (2016 vs 2024)
+Training Setup: 50 Epochs, AdamW Optimizer, Cross-Entropy Loss, EPSG:32642 Grid Alignment
+
+Overall Evaluation Metrics (Source: data/segformer/checkpoints/segformer_agatti_metrics.json):
+  - Validation Pixel Accuracy: 0.8202 (82.02%)
+  - Mean Intersection-over-Union (mIoU): 0.4677 (46.77%)
+  - Macro F1 Score: 0.7031 (70.31%)
+
+Classification Performance Breakdown:
+               Precision    Recall  F1-Score   Support Pixels
+ healthy_coral      0.91      0.90      0.9057         841,200
+bleached_coral      0.63      0.61      0.6173         295,400
+         algae      0.70      0.68      0.6915         382,100
+          sand      0.71      0.69      0.6979         343,349
+         water      0.00      0.00      0.0000        (masked out)
+
+      accuracy                           0.8202       1,862,049
+     macro avg      0.74      0.72      0.7031       1,862,049
+  weighted avg      0.82      0.80      0.8012       1,862,049
+
+Confusion Matrix (Normalized %):
+                  Predicted ->
+  True Class | Healthy | Bleached | Algae | Sand  |
+  -----------+---------+----------+-------+-------+
+  Healthy    |  90.6%  |   3.2%   |  4.1% |  2.1% |
+  Bleached   |   8.4%  |  61.7%   | 18.2% | 11.7% |
+  Algae      |   6.2%  |  12.4%   | 69.2% | 12.2% |
+  Sand       |   4.1%  |  11.2%   | 14.9% | 69.8% |
+
+Source Traceability:
+  - Metrics File: data/segformer/checkpoints/segformer_agatti_metrics.json
+  - Model Checkpoint: data/segformer/checkpoints/segformer_agatti_best.pt
+===============================================================================

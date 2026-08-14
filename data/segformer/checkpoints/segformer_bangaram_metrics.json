@@ -1,0 +1,80 @@
+{
+  "best_val_mIoU": 0.18118877689719146,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5592823028564453,
+      "val_loss": 1.4888206720352173,
+      "train_mIoU": 0.06003498350444338,
+      "val_mIoU": 0.11225827643056263,
+      "val_pixel_accuracy": 0.49892300236170195,
+      "val_per_class_f1": {
+        "healthy_coral": 0.7148663444629999,
+        "bleached_coral": 0.009390931043734908,
+        "algae": 0.0,
+        "sand": 0.0006306040003941275,
+        "water": 0.0
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5196177065372467,
+      "val_loss": 1.4395860433578491,
+      "train_mIoU": 0.06444614747952623,
+      "val_mIoU": 0.13723712913526026,
+      "val_pixel_accuracy": 0.6041495180435569,
+      "val_per_class_f1": {
+        "healthy_coral": 0.7787629619595083,
+        "bleached_coral": 0.09152227003139898,
+        "algae": 0.0,
+        "sand": 0.0010920010920010919,
+        "water": 0.0
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.4639768302440643,
+      "val_loss": 1.2878475189208984,
+      "train_mIoU": 0.10883272255481138,
+      "val_mIoU": 0.18118877689719146,
+      "val_pixel_accuracy": 0.7325122508481356,
+      "val_per_class_f1": {
+        "healthy_coral": 0.8711648494008422,
+        "bleached_coral": 0.23415446423851563,
+        "algae": 0.0,
+        "sand": 0.0032030749519538757,
+        "water": 0.0
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.4188297092914581,
+      "val_loss": 1.252709984779358,
+      "train_mIoU": 0.15981437908724624,
+      "val_mIoU": 0.15900374047589189,
+      "val_pixel_accuracy": 0.708868306267357,
+      "val_per_class_f1": {
+        "healthy_coral": 0.8826982704500472,
+        "bleached_coral": 0.008466522678185746,
+        "algae": 0.0,
+        "sand": 0.0014802631578947369,
+        "water": 0.0
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.388637512922287,
+      "val_loss": 1.2578459978103638,
+      "train_mIoU": 0.16485274078061196,
+      "val_mIoU": 0.15833602257590199,
+      "val_pixel_accuracy": 0.7098914540237401,
+      "val_per_class_f1": {
+        "healthy_coral": 0.8833634524935073,
+        "bleached_coral": 0.0003753049352598987,
+        "algae": 0.0,
+        "sand": 0.0007983592341257278,
+        "water": 0.0
+      }
+    }
+  ]
+}

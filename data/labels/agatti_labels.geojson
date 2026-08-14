@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "agatti_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2135997094467,
+          10.875986880122293
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.54972,
+        "NDCI": 0.118844,
+        "TI": 4.495861,
+        "NDVI": -0.209258,
+        "NDTI": -0.354411,
+        "SWIR": 1.479236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.23415641906065,
+          10.868178687192527
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.533769,
+        "NDCI": 0.130706,
+        "TI": 4.746214,
+        "NDVI": -0.190345,
+        "NDTI": -0.353129,
+        "SWIR": 1.479979
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.21272775769172,
+          10.896620360323404
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.492971,
+        "NDCI": 0.124639,
+        "TI": 5.621411,
+        "NDVI": -0.180071,
+        "NDTI": -0.356394,
+        "SWIR": 1.479397
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17708905405404,
+          10.875233341658864
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.541016,
+        "NDCI": 0.122857,
+        "TI": 4.59709,
+        "NDVI": -0.213777,
+        "NDTI": -0.347753,
+        "SWIR": 1.479818
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.19553598731808,
+          10.917984382705308
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.567973,
+        "NDCI": 0.067818,
+        "TI": 4.306981,
+        "NDVI": -0.220677,
+        "NDTI": -0.350948,
+        "SWIR": 1.479527
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.18284464376978,
+          10.821825266483145
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.576586,
+        "NDCI": 0.066322,
+        "TI": 4.385081,
+        "NDVI": -0.209107,
+        "NDTI": -0.351811,
+        "SWIR": 1.479883
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2287364759209,
+          10.942384963486663
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.538529,
+        "NDCI": 0.088362,
+        "TI": 5.28712,
+        "NDVI": -0.191917,
+        "NDTI": -0.348998,
+        "SWIR": 1.480229
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17082935696978,
+          10.8157639918056
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.57164,
+        "NDCI": 0.070881,
+        "TI": 4.210651,
+        "NDVI": -0.236382,
+        "NDTI": -0.346862,
+        "SWIR": 1.479885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17201336325316,
+          10.830143448040044
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.594363,
+        "NDCI": 0.035237,
+        "TI": 3.951903,
+        "NDVI": -0.243154,
+        "NDTI": -0.345967,
+        "SWIR": 1.480796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.18922233235645,
+          10.910188107458632
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.588276,
+        "NDCI": 0.040891,
+        "TI": 4.236648,
+        "NDVI": -0.227167,
+        "NDTI": -0.348104,
+        "SWIR": 1.479901
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.22631359579583,
+          10.808714880256558
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.53881,
+        "NDCI": 0.055921,
+        "TI": 5.061802,
+        "NDVI": -0.21708,
+        "NDTI": -0.34846,
+        "SWIR": 1.480385
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2490558592092,
+          10.863172084444649
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.589846,
+        "NDCI": 0.036539,
+        "TI": 4.103245,
+        "NDVI": -0.247499,
+        "NDTI": -0.351945,
+        "SWIR": 1.480066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.21289442763717,
+          10.908392230037466
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.57692,
+        "NDCI": 0.047675,
+        "TI": 4.167859,
+        "NDVI": -0.246545,
+        "NDTI": -0.350863,
+        "SWIR": 1.479861
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1604037862299,
+          10.9376100587406
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.574087,
+        "NDCI": 0.066171,
+        "TI": 4.338728,
+        "NDVI": -0.218624,
+        "NDTI": -0.34732,
+        "SWIR": 1.480113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.24841001804188,
+          10.827552891463197
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.536407,
+        "NDCI": 0.065943,
+        "TI": 5.203302,
+        "NDVI": -0.207263,
+        "NDTI": -0.351346,
+        "SWIR": 1.479809
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.24925544878,
+          10.911776384859733
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.57269,
+        "NDCI": 0.054697,
+        "TI": 4.189468,
+        "NDVI": -0.231171,
+        "NDTI": -0.349544,
+        "SWIR": 1.479779
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.15952114418971,
+          10.808912684592837
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.599838,
+        "NDCI": -0.002091,
+        "TI": 3.816517,
+        "NDVI": -0.258922,
+        "NDTI": -0.348592,
+        "SWIR": 1.480068
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1775067135292,
+          10.834042698867258
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.595519,
+        "NDCI": 0.012356,
+        "TI": 4.052225,
+        "NDVI": -0.237601,
+        "NDTI": -0.353207,
+        "SWIR": 1.47967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.18556779852939,
+          10.874877352989555
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.572418,
+        "NDCI": 0.019338,
+        "TI": 4.922016,
+        "NDVI": -0.229092,
+        "NDTI": -0.352272,
+        "SWIR": 1.479957
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.22162975906167,
+          10.913514703636759
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.604372,
+        "NDCI": 0.007754,
+        "TI": 3.932188,
+        "NDVI": -0.257207,
+        "NDTI": -0.350898,
+        "SWIR": 1.479638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.220993880781,
+          10.936466519423046
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.622527,
+        "NDCI": 0.005429,
+        "TI": 3.687311,
+        "NDVI": -0.268551,
+        "NDTI": -0.349019,
+        "SWIR": 1.47995
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2423676749235,
+          10.818328289171115
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.606113,
+        "NDCI": -0.008521,
+        "TI": 3.858983,
+        "NDVI": -0.242696,
+        "NDTI": -0.353114,
+        "SWIR": 1.479996
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17609699413275,
+          10.924656717166402
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "recovering",
+        "NDWI": 0.563211,
+        "NDCI": 0.015817,
+        "TI": 4.814263,
+        "NDVI": -0.240653,
+        "NDTI": -0.35111,
+        "SWIR": 1.480148
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.23832852159029,
+          10.90894582695017
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.609971,
+        "NDCI": -0.014592,
+        "TI": 3.84626,
+        "NDVI": -0.27999,
+        "NDTI": -0.353004,
+        "SWIR": 1.479559
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.23035555764605,
+          10.903641332132455
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.614955,
+        "NDCI": -0.009742,
+        "TI": 3.739768,
+        "NDVI": -0.258332,
+        "NDTI": -0.348069,
+        "SWIR": 1.479791
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.24935186053531,
+          10.821088879642561
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.613083,
+        "NDCI": -0.016394,
+        "TI": 3.925112,
+        "NDVI": -0.23135,
+        "NDTI": -0.349885,
+        "SWIR": 1.480459
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.20494472079262,
+          10.922367308700716
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.576709,
+        "NDCI": 0.017938,
+        "TI": 4.903144,
+        "NDVI": -0.22976,
+        "NDTI": -0.352327,
+        "SWIR": 1.480477
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17098538549614,
+          10.800361019999608
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.60172,
+        "NDCI": -0.005739,
+        "TI": 3.901209,
+        "NDVI": -0.272765,
+        "NDTI": -0.34976,
+        "SWIR": 1.479935
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.23518324752568,
+          10.840441812683038
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.568327,
+        "NDCI": 0.066399,
+        "TI": 4.196993,
+        "NDVI": -0.232894,
+        "NDTI": -0.348927,
+        "SWIR": 1.479967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.16286379181099,
+          10.924004500503218
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.562819,
+        "NDCI": 0.074636,
+        "TI": 4.411487,
+        "NDVI": -0.203236,
+        "NDTI": -0.345751,
+        "SWIR": 1.479455
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.19531301677898,
+          10.90591739866321
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.524048,
+        "NDCI": 0.066837,
+        "TI": 5.391053,
+        "NDVI": -0.208655,
+        "NDTI": -0.356412,
+        "SWIR": 1.480206
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.24523935554609,
+          10.917279448539192
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.556787,
+        "NDCI": 0.049311,
+        "TI": 4.412435,
+        "NDVI": -0.225972,
+        "NDTI": -0.350943,
+        "SWIR": 1.480163
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.18828791064274,
+          10.891356055528176
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.584776,
+        "NDCI": 0.04065,
+        "TI": 4.10426,
+        "NDVI": -0.237435,
+        "NDTI": -0.354108,
+        "SWIR": 1.47984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1799713936658,
+          10.867201377379466
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.57201,
+        "NDCI": 0.056201,
+        "TI": 4.266644,
+        "NDVI": -0.227294,
+        "NDTI": -0.346053,
+        "SWIR": 1.480336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.20468439799714,
+          10.81148011647142
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.533007,
+        "NDCI": 0.073662,
+        "TI": 5.218241,
+        "NDVI": -0.204606,
+        "NDTI": -0.351242,
+        "SWIR": 1.48018
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.17804898740036,
+          10.877385244289165
+        ]
+      },
+      "properties": {
+        "site": "agatti",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.563631,
+        "NDCI": 0.065811,
+        "TI": 4.154777,
+        "NDVI": -0.246974,
+        "NDTI": -0.35341,
+        "SWIR": 1.480467
+      }
+    }
+  ]
+}

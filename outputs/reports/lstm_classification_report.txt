@@ -1,0 +1,30 @@
+ReefScan India — Enhanced LSTM Reef Health Classifier
+=======================================================
+Framework  : NUMPY
+Architecture: LSTM(256) → LSTM(128) → LSTM(64) → Dense(64) → Dense(32) → Softmax
+Dataset    : 324,216 rows | 6 sites | 2016-2024 | 1500 pixels/composite
+Sequences  : 168  (seq_len=8 quarters = 2 years)
+Train/Val/Test: 120/22/26
+
+Test Accuracy : 0.5000
+Macro F1      : 0.2533
+
+Per-class F1:
+  bleaching       0.0000
+  degraded        0.0000
+  healthy         0.6667
+  recovering      0.0000
+  stressed        0.6000
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   bleaching       0.00      0.00      0.00         2
+    degraded       0.00      0.00      0.00         4
+     healthy       0.80      0.57      0.67         7
+  recovering       0.00      0.00      0.00         4
+    stressed       0.43      1.00      0.60         9
+
+    accuracy                           0.50        26
+   macro avg       0.25      0.31      0.25        26
+weighted avg       0.36      0.50      0.39        26

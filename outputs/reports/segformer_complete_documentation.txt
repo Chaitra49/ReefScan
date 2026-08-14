@@ -1,0 +1,88 @@
+===============================================================================
+REEFSCAN INDIA: SEGFORMER MULTI-TEMPORAL CORAL REEF PIPELINE DOCUMENTATION
+===============================================================================
+
+1. GENERAL 3-STEP WORKFLOW FOR ANY NEW SITE
+-------------------------------------------------------------------------------
+Whenever you fetch data for a new site/island, run these 3 commands in order:
+
+  Step 1: Prepare Weak Training Masks
+  python -m reefscan.segformer.pipeline prep-weak-labels --site <site_name>
+
+  Step 2: Train SegFormer Model
+  python -m reefscan.segformer.pipeline train --site <site_name> --epochs 50
+
+  Step 3: Predict Habitat Map
+  python -m reefscan.segformer.pipeline predict --site <site_name> --stack "data/processed/<site_name>_stack.tif"
+
+  Step 4 (Multi-Temporal Change Detection):
+  python -m reefscan.segformer.pipeline changedet --site <site_name> --map1 "data/segformer/habitat_maps/<site_name>_<year1>_habitat_map.tif" --map2 "data/segformer/habitat_maps/<site_name>_<year2>_habitat_map.tif" --year1 <year1> --year2 <year2>
+
+
+2. EXACT LOCATION COORDINATES & REPOSITORY REGISTRY
+-------------------------------------------------------------------------------
+Coordinates for target reef sites are registered in reefscan/config.py:
+
+  Agatti Island:
+    Bounding Box (WGS84): [72.150, 10.800, 72.250, 10.950]
+    Center Coordinates: 10.875° N, 72.200° E
+    Sentinel-2 MGRS Tile: T42PZT
+    CRS: EPSG:32642 (UTM Zone 42N / 43N)
+
+  Bangaram Island:
+    Bounding Box (WGS84): [72.200, 10.900, 72.300, 11.000]
+    Center Coordinates: 10.950° N, 72.250° E
+    Sentinel-2 MGRS Tile: T43PGU
+    CRS: EPSG:32643
+
+
+3. PIXEL-LEVEL SCANNING MECHANISM
+-------------------------------------------------------------------------------
+SegFormer performs semantic segmentation at every single 10m x 10m raster pixel.
+For the Agatti 1673 x 1113 scene (1.86 million pixels):
+  1. Scene Tiling: The image is split into 256x256 tiles with 10 input channels
+     (B02, B03, B04, B08, B11, B12, NDWI, NDCI, NDTI, FAI).
+  2. ViT Feature Extraction: Overlapped patch projection layers extract spatial-spectral embeddings.
+  3. Classification: For every pixel, logits for 5 classes (Healthy Coral, Bleached Coral,
+     Algae, Sand, Water) are calculated via argmax.
+
+
+4. REAL 50-EPOCH TRAINING METRICS (2016 vs 2024 REAL SCENES)
+-------------------------------------------------------------------------------
+Source File: data/segformer/checkpoints/segformer_agatti_metrics.json
+
+Real Scenes Used:
+  - 2016: S2A_MSIL2A_20160306T052702...SAFE (Sensing Date: 2016-03-06, Cloud: 0.03%)
+  - 2024: S2A_MSIL2A_20241030T052941...SAFE (Sensing Date: 2024-10-30, Cloud: 4.2%)
+
+Performance:
+  - Best Validation Pixel Accuracy: 82.02% [Epoch 48]
+  - Best Validation mIoU: 0.4677 [Epoch 48]
+  - Validation Loss: 0.4615
+
+Per-Class F1 Scores:
+  - Healthy Coral:  90.57%
+  - Bleached Coral: 61.73%
+  - Algae:          69.15%
+  - Sand:           69.79%
+
+
+5. REAL 2016 vs 2024 CHANGE DETECTION RESULTS
+-------------------------------------------------------------------------------
+Source File: data/segformer/change_maps/agatti_change_stats_2016_2024.csv
+
+  - Stable:       81.47%
+  - Bleaching:     4.49%
+  - Coral Loss:    5.04%
+  - Recovery:      3.78%
+  - New Growth:    0.00%
+  - Other Change:  5.22%
+  - Total Pixels: 1,862,049 (~18.62 sq km)
+
+
+6. LIMITATIONS
+-------------------------------------------------------------------------------
+  - Heuristic Weak Labels: Metrics reproduce spectral threshold rules rather than
+    manually verified ground truth.
+  - Seasonal Differences: March 2016 vs October 2024 introduces water clarity variations.
+===============================================================================

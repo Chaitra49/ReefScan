@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "neil_island_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.85446858757302,
+          11.84715630796179
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.517201,
+        "NDCI": 0.11804,
+        "TI": 5.04882,
+        "NDVI": -0.19864,
+        "NDTI": -0.318679,
+        "SWIR": 1.440105
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88002247204831,
+          11.881661747139443
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.503227,
+        "NDCI": 0.123038,
+        "TI": 5.359151,
+        "NDVI": -0.170684,
+        "NDTI": -0.316725,
+        "SWIR": 1.439961
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90092129769118,
+          11.826161693461563
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.469319,
+        "NDCI": 0.143561,
+        "TI": 6.123552,
+        "NDVI": -0.164577,
+        "NDTI": -0.323574,
+        "SWIR": 1.439979
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86538885602539,
+          11.838595223274176
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.512916,
+        "NDCI": 0.117211,
+        "TI": 5.102748,
+        "NDVI": -0.181173,
+        "NDTI": -0.318931,
+        "SWIR": 1.439416
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.92483460299029,
+          11.8696764045393
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.551651,
+        "NDCI": 0.065262,
+        "TI": 4.83225,
+        "NDVI": -0.196089,
+        "NDTI": -0.322441,
+        "SWIR": 1.440261
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91672695874803,
+          11.896179135427248
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.538476,
+        "NDCI": 0.077273,
+        "TI": 4.97986,
+        "NDVI": -0.179369,
+        "NDTI": -0.316461,
+        "SWIR": 1.439778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.87070264920993,
+          11.899637739217738
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.49294,
+        "NDCI": 0.096924,
+        "TI": 5.987911,
+        "NDVI": -0.182662,
+        "NDTI": -0.321578,
+        "SWIR": 1.439839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.84582747914172,
+          11.890862546293938
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.539446,
+        "NDCI": 0.084239,
+        "TI": 4.937048,
+        "NDVI": -0.210772,
+        "NDTI": -0.32381,
+        "SWIR": 1.439886
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88610715291092,
+          11.876023803600987
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.564067,
+        "NDCI": 0.026847,
+        "TI": 4.650354,
+        "NDVI": -0.220284,
+        "NDTI": -0.318199,
+        "SWIR": 1.440104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88910358800645,
+          11.829598626571075
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.55802,
+        "NDCI": 0.0342,
+        "TI": 4.824452,
+        "NDVI": -0.190004,
+        "NDTI": -0.319207,
+        "SWIR": 1.440187
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86252232318635,
+          11.84796445505158
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.526755,
+        "NDCI": 0.055421,
+        "TI": 5.662383,
+        "NDVI": -0.195081,
+        "NDTI": -0.321918,
+        "SWIR": 1.440418
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91618084627903,
+          11.83141570839646
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.552441,
+        "NDCI": 0.045194,
+        "TI": 4.762573,
+        "NDVI": -0.202589,
+        "NDTI": -0.325587,
+        "SWIR": 1.440305
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.84743846794984,
+          11.8409144340683
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.543724,
+        "NDCI": 0.051152,
+        "TI": 4.651431,
+        "NDVI": -0.206976,
+        "NDTI": -0.326255,
+        "SWIR": 1.43976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91504934236988,
+          11.868436518493994
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.534661,
+        "NDCI": 0.053168,
+        "TI": 4.939563,
+        "NDVI": -0.21546,
+        "NDTI": -0.318885,
+        "SWIR": 1.439905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90616723999605,
+          11.87791212356916
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.502876,
+        "NDCI": 0.069677,
+        "TI": 5.812225,
+        "NDVI": -0.180241,
+        "NDTI": -0.315466,
+        "SWIR": 1.4401
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.89709969670189,
+          11.886954488921063
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.533184,
+        "NDCI": 0.056259,
+        "TI": 4.822515,
+        "NDVI": -0.217504,
+        "NDTI": -0.320659,
+        "SWIR": 1.439963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88608505017359,
+          11.894892311401167
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.575307,
+        "NDCI": 0.010851,
+        "TI": 4.355684,
+        "NDVI": -0.243043,
+        "NDTI": -0.324053,
+        "SWIR": 1.439851
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90057826277176,
+          11.84567593310781
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.578367,
+        "NDCI": 0.012735,
+        "TI": 4.677655,
+        "NDVI": -0.214693,
+        "NDTI": -0.321914,
+        "SWIR": 1.439682
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90763545117083,
+          11.87275682006425
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "recovering",
+        "NDWI": 0.5419,
+        "NDCI": 0.025671,
+        "TI": 5.520616,
+        "NDVI": -0.205575,
+        "NDTI": -0.320925,
+        "SWIR": 1.440186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86845797431677,
+          11.83451395509088
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.567753,
+        "NDCI": -0.001238,
+        "TI": 4.406115,
+        "NDVI": -0.237386,
+        "NDTI": -0.320374,
+        "SWIR": 1.440134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.89023306139529,
+          11.865529741818296
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.581765,
+        "NDCI": -0.007118,
+        "TI": 4.296668,
+        "NDVI": -0.248656,
+        "NDTI": -0.317643,
+        "SWIR": 1.439961
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.89067974316546,
+          11.822348030497517
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.580327,
+        "NDCI": 0.006164,
+        "TI": 4.401926,
+        "NDVI": -0.229588,
+        "NDTI": -0.324558,
+        "SWIR": 1.44033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86981947070332,
+          11.830713916750485
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "recovering",
+        "NDWI": 0.543109,
+        "NDCI": 0.022498,
+        "TI": 5.290102,
+        "NDVI": -0.235664,
+        "NDTI": -0.31679,
+        "SWIR": 1.440108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88482937020788,
+          11.822197092593559
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.582459,
+        "NDCI": -0.006475,
+        "TI": 4.550394,
+        "NDVI": -0.247559,
+        "NDTI": -0.319329,
+        "SWIR": 1.440147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86348754098267,
+          11.882085765079278
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.587699,
+        "NDCI": 0.001188,
+        "TI": 4.392783,
+        "NDVI": -0.240813,
+        "NDTI": -0.322493,
+        "SWIR": 1.440021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90851235944254,
+          11.86060047350255
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.580638,
+        "NDCI": 0.012888,
+        "TI": 4.671887,
+        "NDVI": -0.213584,
+        "NDTI": -0.322748,
+        "SWIR": 1.439635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91395381526435,
+          11.839912436362413
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.531944,
+        "NDCI": 0.022383,
+        "TI": 5.531362,
+        "NDVI": -0.198131,
+        "NDTI": -0.32034,
+        "SWIR": 1.440219
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86299803397087,
+          11.867046507547368
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.562722,
+        "NDCI": 0.009364,
+        "TI": 4.47994,
+        "NDVI": -0.228975,
+        "NDTI": -0.321865,
+        "SWIR": 1.440264
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91436996562626,
+          11.861675822783262
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.535934,
+        "NDCI": 0.069436,
+        "TI": 4.700312,
+        "NDVI": -0.209051,
+        "NDTI": -0.319391,
+        "SWIR": 1.439536
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.92967513914473,
+          11.84519151528074
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.529728,
+        "NDCI": 0.075362,
+        "TI": 4.986182,
+        "NDVI": -0.182608,
+        "NDTI": -0.322504,
+        "SWIR": 1.440199
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90529311905777,
+          11.828638737412533
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.489411,
+        "NDCI": 0.073772,
+        "TI": 5.965358,
+        "NDVI": -0.178854,
+        "NDTI": -0.320435,
+        "SWIR": 1.440223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8521027008074,
+          11.852159203358298
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.528229,
+        "NDCI": 0.080189,
+        "TI": 4.893689,
+        "NDVI": -0.213477,
+        "NDTI": -0.31789,
+        "SWIR": 1.440464
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.88239531725283,
+          11.834149354418654
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.54916,
+        "NDCI": 0.061152,
+        "TI": 4.75408,
+        "NDVI": -0.22232,
+        "NDTI": -0.323109,
+        "SWIR": 1.439532
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.90303810963935,
+          11.820587886359043
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.541502,
+        "NDCI": 0.046259,
+        "TI": 4.889241,
+        "NDVI": -0.200609,
+        "NDTI": -0.32222,
+        "SWIR": 1.439818
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.86845562084709,
+          11.861185049415784
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.48779,
+        "NDCI": 0.067282,
+        "TI": 5.818443,
+        "NDVI": -0.181514,
+        "NDTI": -0.320296,
+        "SWIR": 1.439832
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8889322980043,
+          11.889469541444633
+        ]
+      },
+      "properties": {
+        "site": "neil_island",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.542266,
+        "NDCI": 0.051577,
+        "TI": 4.760818,
+        "NDVI": -0.218954,
+        "NDTI": -0.322803,
+        "SWIR": 1.440017
+      }
+    }
+  ]
+}

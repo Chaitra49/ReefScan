@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "bangaram_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30431738524995,
+          10.971007263629101
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.581053,
+        "NDCI": 0.108472,
+        "TI": 4.213643,
+        "NDVI": -0.224054,
+        "NDTI": -0.372874,
+        "SWIR": 1.52018
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.32871782031806,
+          10.987529334898799
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.567275,
+        "NDCI": 0.117744,
+        "TI": 4.316168,
+        "NDVI": -0.212441,
+        "NDTI": -0.374349,
+        "SWIR": 1.52002
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27051276412088,
+          10.97202062795742
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.536206,
+        "NDCI": 0.125404,
+        "TI": 5.291139,
+        "NDVI": -0.199279,
+        "NDTI": -0.370921,
+        "SWIR": 1.519944
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.32702618841572,
+          10.982524224731815
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.551612,
+        "NDCI": 0.128996,
+        "TI": 4.261099,
+        "NDVI": -0.238343,
+        "NDTI": -0.370737,
+        "SWIR": 1.520268
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3270249960003,
+          10.977612682122235
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.611592,
+        "NDCI": 0.07077,
+        "TI": 3.897168,
+        "NDVI": -0.250359,
+        "NDTI": -0.371998,
+        "SWIR": 1.519719
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29068581164788,
+          10.990239487735208
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.592919,
+        "NDCI": 0.080879,
+        "TI": 4.104841,
+        "NDVI": -0.222845,
+        "NDTI": -0.378483,
+        "SWIR": 1.520064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.32529116638148,
+          10.959907959755837
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.571398,
+        "NDCI": 0.085192,
+        "TI": 5.002097,
+        "NDVI": -0.212923,
+        "NDTI": -0.372076,
+        "SWIR": 1.520086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2766846974729,
+          10.98809415270415
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.589703,
+        "NDCI": 0.051077,
+        "TI": 4.052438,
+        "NDVI": -0.258503,
+        "NDTI": -0.368377,
+        "SWIR": 1.519713
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.32493697013335,
+          11.005615146798942
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.62864,
+        "NDCI": 0.03185,
+        "TI": 3.727447,
+        "NDVI": -0.264294,
+        "NDTI": -0.366818,
+        "SWIR": 1.519789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3075967210252,
+          11.007280966488974
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.609425,
+        "NDCI": 0.038138,
+        "TI": 3.825403,
+        "NDVI": -0.227883,
+        "NDTI": -0.365911,
+        "SWIR": 1.519731
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27389112743569,
+          11.020390763526448
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.572986,
+        "NDCI": 0.044088,
+        "TI": 4.81914,
+        "NDVI": -0.229319,
+        "NDTI": -0.372317,
+        "SWIR": 1.520122
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30977335876578,
+          11.031937749112549
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.613828,
+        "NDCI": 0.033494,
+        "TI": 3.866942,
+        "NDVI": -0.271481,
+        "NDTI": -0.371702,
+        "SWIR": 1.520126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30981485777576,
+          11.024377867394612
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.606952,
+        "NDCI": 0.038538,
+        "TI": 3.828489,
+        "NDVI": -0.245331,
+        "NDTI": -0.371496,
+        "SWIR": 1.520118
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.28393746705372,
+          11.03241081069081
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.611596,
+        "NDCI": 0.047745,
+        "TI": 3.923322,
+        "NDVI": -0.238891,
+        "NDTI": -0.366677,
+        "SWIR": 1.520112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29565639428733,
+          11.025432351447266
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.561192,
+        "NDCI": 0.060111,
+        "TI": 4.965262,
+        "NDVI": -0.225065,
+        "NDTI": -0.365218,
+        "SWIR": 1.519964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27504422335117,
+          10.993224488431085
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.586456,
+        "NDCI": 0.06338,
+        "TI": 3.839794,
+        "NDVI": -0.261951,
+        "NDTI": -0.366967,
+        "SWIR": 1.519413
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27885883266542,
+          10.993347018988214
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.63935,
+        "NDCI": 0.009191,
+        "TI": 3.434385,
+        "NDVI": -0.279934,
+        "NDTI": -0.36898,
+        "SWIR": 1.51996
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27037559539104,
+          10.981550703491283
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.623318,
+        "NDCI": 0.015008,
+        "TI": 3.714552,
+        "NDVI": -0.264178,
+        "NDTI": -0.373027,
+        "SWIR": 1.519684
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.26814922479377,
+          11.031458440806235
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "recovering",
+        "NDWI": 0.586041,
+        "NDCI": 0.028659,
+        "TI": 4.648654,
+        "NDVI": -0.260644,
+        "NDTI": -0.370464,
+        "SWIR": 1.519939
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30400529636364,
+          11.040038348306387
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.623522,
+        "NDCI": -0.001803,
+        "TI": 3.590332,
+        "NDVI": -0.285738,
+        "NDTI": -0.373803,
+        "SWIR": 1.51941
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.27641603609663,
+          10.989349007716596
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.660131,
+        "NDCI": -0.002233,
+        "TI": 3.404124,
+        "NDVI": -0.284584,
+        "NDTI": -0.368771,
+        "SWIR": 1.519878
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.26861914645363,
+          10.97383687712033
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.640811,
+        "NDCI": -0.013182,
+        "TI": 3.638183,
+        "NDVI": -0.269673,
+        "NDTI": -0.375298,
+        "SWIR": 1.520333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29914516009148,
+          11.003191544504318
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.598827,
+        "NDCI": 0.005054,
+        "TI": 4.450575,
+        "NDVI": -0.257681,
+        "NDTI": -0.374188,
+        "SWIR": 1.519885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29992880277945,
+          11.031716028363217
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.635939,
+        "NDCI": 0.003108,
+        "TI": 3.619938,
+        "NDVI": -0.284841,
+        "NDTI": -0.37676,
+        "SWIR": 1.520055
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.31633621688191,
+          10.98169617450598
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.637736,
+        "NDCI": -0.003886,
+        "TI": 3.531598,
+        "NDVI": -0.289665,
+        "NDTI": -0.371138,
+        "SWIR": 1.519789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30218410274611,
+          10.974379920330666
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.641434,
+        "NDCI": -0.0044,
+        "TI": 3.754182,
+        "NDVI": -0.257716,
+        "NDTI": -0.370799,
+        "SWIR": 1.520153
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30093865970338,
+          10.98464265716655
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.599806,
+        "NDCI": 0.010819,
+        "TI": 4.594151,
+        "NDVI": -0.24467,
+        "NDTI": -0.372197,
+        "SWIR": 1.520025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.28370725426112,
+          11.030968837157971
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.621767,
+        "NDCI": -0.004011,
+        "TI": 3.584344,
+        "NDVI": -0.282646,
+        "NDTI": -0.372028,
+        "SWIR": 1.520018
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.28822547808741,
+          10.985331635495934
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.605259,
+        "NDCI": 0.062045,
+        "TI": 3.852181,
+        "NDVI": -0.258698,
+        "NDTI": -0.371112,
+        "SWIR": 1.52063
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.28199175544539,
+          10.994950933405905
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.592148,
+        "NDCI": 0.069243,
+        "TI": 3.998349,
+        "NDVI": -0.240629,
+        "NDTI": -0.36218,
+        "SWIR": 1.519586
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29396496671134,
+          10.997324064434109
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.55689,
+        "NDCI": 0.070361,
+        "TI": 4.971927,
+        "NDVI": -0.222197,
+        "NDTI": -0.368127,
+        "SWIR": 1.520555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.29828559759738,
+          10.96567924957944
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.591351,
+        "NDCI": 0.058511,
+        "TI": 3.9234,
+        "NDVI": -0.253647,
+        "NDTI": -0.36893,
+        "SWIR": 1.519917
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3223799755723,
+          11.02447328371089
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.609882,
+        "NDCI": 0.050171,
+        "TI": 3.819324,
+        "NDVI": -0.260035,
+        "NDTI": -0.3729,
+        "SWIR": 1.520059
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.30178499625531,
+          10.981113982105875
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.608955,
+        "NDCI": 0.073264,
+        "TI": 3.954782,
+        "NDVI": -0.237762,
+        "NDTI": -0.377008,
+        "SWIR": 1.519906
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3297945755268,
+          11.024234755257346
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.561117,
+        "NDCI": 0.060923,
+        "TI": 4.933301,
+        "NDVI": -0.235209,
+        "NDTI": -0.36611,
+        "SWIR": 1.519655
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.28161137145476,
+          10.97129353369167
+        ]
+      },
+      "properties": {
+        "site": "bangaram",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.608106,
+        "NDCI": 0.063282,
+        "TI": 3.935015,
+        "NDVI": -0.254445,
+        "NDTI": -0.371485,
+        "SWIR": 1.519422
+      }
+    }
+  ]
+}

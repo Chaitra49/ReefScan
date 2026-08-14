@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "havelock_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05008963199967,
+          12.02649924187695
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "bleaching",
+        "NDWI": 0.497086,
+        "NDCI": 0.127025,
+        "TI": 5.925099,
+        "NDVI": -0.162091,
+        "NDTI": -0.282599,
+        "SWIR": 1.380437
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05064621241176,
+          11.979644780016587
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "bleaching",
+        "NDWI": 0.46535,
+        "NDCI": 0.139124,
+        "TI": 6.082338,
+        "NDVI": -0.133301,
+        "NDTI": -0.278091,
+        "SWIR": 1.379811
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05296261635101,
+          12.065627327337538
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.43337,
+        "NDCI": 0.14223,
+        "TI": 7.006743,
+        "NDVI": -0.140061,
+        "NDTI": -0.279144,
+        "SWIR": 1.38023
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.93942861511594,
+          11.987443678352331
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "bleaching",
+        "NDWI": 0.475527,
+        "NDCI": 0.116558,
+        "TI": 5.995567,
+        "NDVI": -0.165239,
+        "NDTI": -0.278645,
+        "SWIR": 1.379461
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01711885657774,
+          12.071323033870533
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.515638,
+        "NDCI": 0.069298,
+        "TI": 5.57644,
+        "NDVI": -0.187509,
+        "NDTI": -0.286121,
+        "SWIR": 1.380078
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01669742734686,
+          12.005159817818216
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "bleaching",
+        "NDWI": 0.511122,
+        "NDCI": 0.093749,
+        "TI": 5.821356,
+        "NDVI": -0.152576,
+        "NDTI": -0.278771,
+        "SWIR": 1.380636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02116310407949,
+          12.02080285684893
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.477541,
+        "NDCI": 0.099257,
+        "TI": 6.727094,
+        "NDVI": -0.154581,
+        "NDTI": -0.280871,
+        "SWIR": 1.379833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.97549750616082,
+          12.027825318559678
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "bleaching",
+        "NDWI": 0.504141,
+        "NDCI": 0.076162,
+        "TI": 5.70059,
+        "NDVI": -0.185294,
+        "NDTI": -0.286459,
+        "SWIR": 1.380093
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.03680829298767,
+          12.075976598524054
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.528276,
+        "NDCI": 0.032998,
+        "TI": 5.394781,
+        "NDVI": -0.188334,
+        "NDTI": -0.281627,
+        "SWIR": 1.379837
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.94759762627127,
+          12.04270241626193
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.520418,
+        "NDCI": 0.050408,
+        "TI": 5.686684,
+        "NDVI": -0.158184,
+        "NDTI": -0.283102,
+        "SWIR": 1.379986
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00307332863942,
+          11.962842960527446
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.482262,
+        "NDCI": 0.058859,
+        "TI": 6.554213,
+        "NDVI": -0.168586,
+        "NDTI": -0.276621,
+        "SWIR": 1.379607
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.98984657130214,
+          12.021476201500224
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.507551,
+        "NDCI": 0.051696,
+        "TI": 5.526617,
+        "NDVI": -0.198114,
+        "NDTI": -0.277177,
+        "SWIR": 1.380167
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.99436499999547,
+          12.051031291533816
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.528106,
+        "NDCI": 0.0681,
+        "TI": 5.536595,
+        "NDVI": -0.187048,
+        "NDTI": -0.280689,
+        "SWIR": 1.379881
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.987337253714,
+          11.987268544433588
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "bleaching",
+        "NDWI": 0.507703,
+        "NDCI": 0.075311,
+        "TI": 5.78237,
+        "NDVI": -0.1647,
+        "NDTI": -0.276482,
+        "SWIR": 1.380039
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0133336369757,
+          12.059601056675195
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.471292,
+        "NDCI": 0.085371,
+        "TI": 6.619873,
+        "NDVI": -0.156252,
+        "NDTI": -0.278611,
+        "SWIR": 1.380102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9881976724862,
+          12.064529141595417
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "bleaching",
+        "NDWI": 0.50136,
+        "NDCI": 0.071145,
+        "TI": 5.644615,
+        "NDVI": -0.196401,
+        "NDTI": -0.280405,
+        "SWIR": 1.380062
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.03836165371227,
+          11.991604338897615
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.554438,
+        "NDCI": 0.011581,
+        "TI": 5.176163,
+        "NDVI": -0.216785,
+        "NDTI": -0.278246,
+        "SWIR": 1.380159
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04158566752263,
+          11.99623000707445
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.535839,
+        "NDCI": 0.027724,
+        "TI": 5.412292,
+        "NDVI": -0.187111,
+        "NDTI": -0.284022,
+        "SWIR": 1.379863
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.93880874962713,
+          12.078403559525698
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.491857,
+        "NDCI": 0.029062,
+        "TI": 6.297265,
+        "NDVI": -0.180304,
+        "NDTI": -0.283559,
+        "SWIR": 1.380259
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05087518414017,
+          12.060200809717642
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.538044,
+        "NDCI": 0.016706,
+        "TI": 5.358523,
+        "NDVI": -0.211926,
+        "NDTI": -0.278633,
+        "SWIR": 1.380188
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0478975286127,
+          11.999813814704577
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.570914,
+        "NDCI": 0.002725,
+        "TI": 5.103647,
+        "NDVI": -0.211916,
+        "NDTI": -0.283953,
+        "SWIR": 1.379918
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0239938386124,
+          12.057801086088688
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.547005,
+        "NDCI": 0.005522,
+        "TI": 5.259902,
+        "NDVI": -0.210644,
+        "NDTI": -0.278241,
+        "SWIR": 1.380709
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04789856733224,
+          12.011832990130992
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.501039,
+        "NDCI": 0.019343,
+        "TI": 6.184574,
+        "NDVI": -0.187289,
+        "NDTI": -0.281198,
+        "SWIR": 1.379519
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9711962510749,
+          12.05616501616395
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.54992,
+        "NDCI": 0.013964,
+        "TI": 5.141821,
+        "NDVI": -0.226004,
+        "NDTI": -0.272787,
+        "SWIR": 1.380122
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.93551870809907,
+          12.070771790001782
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.563827,
+        "NDCI": 0.003922,
+        "TI": 5.173819,
+        "NDVI": -0.207688,
+        "NDTI": -0.281931,
+        "SWIR": 1.379747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02206309862986,
+          12.030915651702784
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.553444,
+        "NDCI": 0.011995,
+        "TI": 5.285339,
+        "NDVI": -0.187886,
+        "NDTI": -0.282202,
+        "SWIR": 1.38024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.93905274645043,
+          12.00598982185087
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.503279,
+        "NDCI": 0.019695,
+        "TI": 6.278855,
+        "NDVI": -0.173746,
+        "NDTI": -0.282764,
+        "SWIR": 1.380245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00553131490537,
+          12.034709942445321
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.562681,
+        "NDCI": 0.011926,
+        "TI": 5.39823,
+        "NDVI": -0.206863,
+        "NDTI": -0.28611,
+        "SWIR": 1.380391
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01028155777023,
+          12.058123368564056
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "bleaching",
+        "NDWI": 0.519552,
+        "NDCI": 0.070701,
+        "TI": 5.60182,
+        "NDVI": -0.173009,
+        "NDTI": -0.283256,
+        "SWIR": 1.380154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.94979463924386,
+          12.023693679586293
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "bleaching",
+        "NDWI": 0.497316,
+        "NDCI": 0.084099,
+        "TI": 5.69616,
+        "NDVI": -0.160988,
+        "NDTI": -0.283271,
+        "SWIR": 1.379887
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02339198420319,
+          12.022279106181989
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.469807,
+        "NDCI": 0.095348,
+        "TI": 6.658293,
+        "NDVI": -0.158804,
+        "NDTI": -0.281106,
+        "SWIR": 1.379827
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.03600938632253,
+          12.021840399788468
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.49962,
+        "NDCI": 0.067515,
+        "TI": 5.712389,
+        "NDVI": -0.190697,
+        "NDTI": -0.282622,
+        "SWIR": 1.379966
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9534785931634,
+          12.03322735027012
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.526892,
+        "NDCI": 0.056443,
+        "TI": 5.503895,
+        "NDVI": -0.199811,
+        "NDTI": -0.283619,
+        "SWIR": 1.380032
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.94753337292534,
+          12.015810010227202
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.507453,
+        "NDCI": 0.065425,
+        "TI": 5.674342,
+        "NDVI": -0.18025,
+        "NDTI": -0.28669,
+        "SWIR": 1.379913
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00631763965237,
+          12.001826792152587
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.483156,
+        "NDCI": 0.083204,
+        "TI": 6.579946,
+        "NDVI": -0.151507,
+        "NDTI": -0.275151,
+        "SWIR": 1.380281
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.99900402354083,
+          11.996294574214502
+        ]
+      },
+      "properties": {
+        "site": "havelock",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.502422,
+        "NDCI": 0.057912,
+        "TI": 5.687774,
+        "NDVI": -0.181452,
+        "NDTI": -0.282648,
+        "SWIR": 1.380078
+      }
+    }
+  ]
+}

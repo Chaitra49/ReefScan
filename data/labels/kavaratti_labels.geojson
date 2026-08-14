@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "kavaratti_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.66770713229566,
+          10.543506978750935
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.515998,
+        "NDCI": 0.108908,
+        "TI": 5.408736,
+        "NDVI": -0.19088,
+        "NDTI": -0.299524,
+        "SWIR": 1.410109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.62624616686365,
+          10.575441951757652
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "bleaching",
+        "NDWI": 0.50027,
+        "NDCI": 0.125368,
+        "TI": 5.550268,
+        "NDVI": -0.169398,
+        "NDTI": -0.305909,
+        "SWIR": 1.409794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.67114474188696,
+          10.624332014189008
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.449301,
+        "NDCI": 0.150572,
+        "TI": 6.530151,
+        "NDVI": -0.167229,
+        "NDTI": -0.308166,
+        "SWIR": 1.410033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6586640829676,
+          10.561137839192046
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "bleaching",
+        "NDWI": 0.497377,
+        "NDCI": 0.117804,
+        "TI": 5.514986,
+        "NDVI": -0.189569,
+        "NDTI": -0.308885,
+        "SWIR": 1.410196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.65826484978301,
+          10.553002608368658
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.535626,
+        "NDCI": 0.076267,
+        "TI": 5.112987,
+        "NDVI": -0.203708,
+        "NDTI": -0.313317,
+        "SWIR": 1.409843
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6881687563844,
+          10.572196927936641
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.529499,
+        "NDCI": 0.087,
+        "TI": 5.370079,
+        "NDVI": -0.184924,
+        "NDTI": -0.311478,
+        "SWIR": 1.410161
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63215196596155,
+          10.591130599660094
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.482978,
+        "NDCI": 0.092733,
+        "TI": 6.207487,
+        "NDVI": -0.176544,
+        "NDTI": -0.314031,
+        "SWIR": 1.410136
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63409463557815,
+          10.561056572062856
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.523578,
+        "NDCI": 0.071144,
+        "TI": 5.140532,
+        "NDVI": -0.190993,
+        "NDTI": -0.309634,
+        "SWIR": 1.410048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.68186883956895,
+          10.568664251703293
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.546862,
+        "NDCI": 0.056822,
+        "TI": 4.963851,
+        "NDVI": -0.207604,
+        "NDTI": -0.306452,
+        "SWIR": 1.409722
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63195605412537,
+          10.551694378838699
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.550525,
+        "NDCI": 0.060375,
+        "TI": 5.030654,
+        "NDVI": -0.190376,
+        "NDTI": -0.317844,
+        "SWIR": 1.410245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.68602817699025,
+          10.556647528095477
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.516651,
+        "NDCI": 0.056276,
+        "TI": 5.947628,
+        "NDVI": -0.188364,
+        "NDTI": -0.307882,
+        "SWIR": 1.410369
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63003183758259,
+          10.588749855308876
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.538514,
+        "NDCI": 0.045076,
+        "TI": 5.003891,
+        "NDVI": -0.208095,
+        "NDTI": -0.312153,
+        "SWIR": 1.40993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.67020283157245,
+          10.622442956429575
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.53835,
+        "NDCI": 0.055484,
+        "TI": 4.969603,
+        "NDVI": -0.208211,
+        "NDTI": -0.312089,
+        "SWIR": 1.409922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64002319989734,
+          10.563400744309783
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.529126,
+        "NDCI": 0.072281,
+        "TI": 5.282318,
+        "NDVI": -0.186863,
+        "NDTI": -0.304863,
+        "SWIR": 1.409934
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64355749669916,
+          10.556313327848295
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.482201,
+        "NDCI": 0.071347,
+        "TI": 6.149769,
+        "NDVI": -0.197914,
+        "NDTI": -0.30259,
+        "SWIR": 1.41047
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63096400569623,
+          10.570095858365905
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.52988,
+        "NDCI": 0.058838,
+        "TI": 5.071775,
+        "NDVI": -0.211966,
+        "NDTI": -0.308392,
+        "SWIR": 1.410172
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.69669740822827,
+          10.55254081145481
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.573205,
+        "NDCI": 0.012098,
+        "TI": 4.770814,
+        "NDVI": -0.224258,
+        "NDTI": -0.313774,
+        "SWIR": 1.410461
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6975809788584,
+          10.557739839219503
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.547556,
+        "NDCI": 0.009703,
+        "TI": 4.940531,
+        "NDVI": -0.209031,
+        "NDTI": -0.310889,
+        "SWIR": 1.410156
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64533841462485,
+          10.565997104773876
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.515914,
+        "NDCI": 0.024483,
+        "TI": 5.72295,
+        "NDVI": -0.202634,
+        "NDTI": -0.311894,
+        "SWIR": 1.410104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64798709914234,
+          10.572938286789974
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.556314,
+        "NDCI": 0.009609,
+        "TI": 4.753404,
+        "NDVI": -0.222141,
+        "NDTI": -0.312421,
+        "SWIR": 1.409558
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.62233245931498,
+          10.589250848455118
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.591113,
+        "NDCI": -0.006099,
+        "TI": 4.650527,
+        "NDVI": -0.232001,
+        "NDTI": -0.308932,
+        "SWIR": 1.410059
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64654764774544,
+          10.618944198674244
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.566786,
+        "NDCI": 0.005506,
+        "TI": 4.811011,
+        "NDVI": -0.217041,
+        "NDTI": -0.317706,
+        "SWIR": 1.409433
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.65425710642317,
+          10.605233142135635
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "recovering",
+        "NDWI": 0.547515,
+        "NDCI": 0.009913,
+        "TI": 5.746539,
+        "NDVI": -0.19527,
+        "NDTI": -0.315314,
+        "SWIR": 1.410013
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.67061245373289,
+          10.6115120096214
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.549223,
+        "NDCI": -0.00407,
+        "TI": 4.715356,
+        "NDVI": -0.225172,
+        "NDTI": -0.307985,
+        "SWIR": 1.410215
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.61886036237979,
+          10.60016504195441
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.57659,
+        "NDCI": -0.012415,
+        "TI": 4.707425,
+        "NDVI": -0.214605,
+        "NDTI": -0.305168,
+        "SWIR": 1.40996
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6315175349637,
+          10.592102688880587
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.570428,
+        "NDCI": 0.001932,
+        "TI": 4.80902,
+        "NDVI": -0.216689,
+        "NDTI": -0.310397,
+        "SWIR": 1.409692
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64844305942944,
+          10.604892102727614
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.532482,
+        "NDCI": 0.01405,
+        "TI": 5.831568,
+        "NDVI": -0.20284,
+        "NDTI": -0.306344,
+        "SWIR": 1.410073
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.66090984119421,
+          10.611450324113312
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.577673,
+        "NDCI": -0.004263,
+        "TI": 4.82232,
+        "NDVI": -0.230232,
+        "NDTI": -0.313726,
+        "SWIR": 1.409724
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6213347052701,
+          10.622022081447614
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.528003,
+        "NDCI": 0.062652,
+        "TI": 5.111481,
+        "NDVI": -0.19375,
+        "NDTI": -0.309277,
+        "SWIR": 1.409872
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.67394578682618,
+          10.541374654976607
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.519424,
+        "NDCI": 0.088086,
+        "TI": 5.352556,
+        "NDVI": -0.174054,
+        "NDTI": -0.309053,
+        "SWIR": 1.410638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.66481057145192,
+          10.542186630938279
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "bleaching",
+        "NDWI": 0.468871,
+        "NDCI": 0.092645,
+        "TI": 6.22092,
+        "NDVI": -0.168343,
+        "NDTI": -0.313179,
+        "SWIR": 1.409741
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.67763472714313,
+          10.56183970751534
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.525969,
+        "NDCI": 0.063946,
+        "TI": 5.180489,
+        "NDVI": -0.201466,
+        "NDTI": -0.310707,
+        "SWIR": 1.409811
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.69025490570867,
+          10.608078248392065
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.54141,
+        "NDCI": 0.046374,
+        "TI": 5.025274,
+        "NDVI": -0.208394,
+        "NDTI": -0.31386,
+        "SWIR": 1.409731
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6903548819499,
+          10.545087510731353
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.519766,
+        "NDCI": 0.060709,
+        "TI": 5.277857,
+        "NDVI": -0.182621,
+        "NDTI": -0.307652,
+        "SWIR": 1.40964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.68397133126446,
+          10.600044240384952
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.508618,
+        "NDCI": 0.066481,
+        "TI": 6.096909,
+        "NDVI": -0.177988,
+        "NDTI": -0.316694,
+        "SWIR": 1.410092
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64545653858563,
+          10.621310002335045
+        ]
+      },
+      "properties": {
+        "site": "kavaratti",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.546695,
+        "NDCI": 0.061103,
+        "TI": 5.177087,
+        "NDVI": -0.206792,
+        "NDTI": -0.309901,
+        "SWIR": 1.409955
+      }
+    }
+  ]
+}

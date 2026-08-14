@@ -1,0 +1,840 @@
+{
+  "type": "FeatureCollection",
+  "name": "north_button_reef_health_labels",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.03726046121696,
+          12.648193226308642
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2016-02-15",
+        "year": 2016,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.60165,
+        "NDCI": 0.106979,
+        "TI": 3.869939,
+        "NDVI": -0.242253,
+        "NDTI": -0.382952,
+        "SWIR": 1.550281
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05298469136966,
+          12.635971253024866
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2016-05-15",
+        "year": 2016,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.580945,
+        "NDCI": 0.133147,
+        "TI": 4.158688,
+        "NDVI": -0.248892,
+        "NDTI": -0.3922,
+        "SWIR": 1.549603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00874519980748,
+          12.66367612641153
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2016-08-15",
+        "year": 2016,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.550963,
+        "NDCI": 0.13104,
+        "TI": 4.953913,
+        "NDVI": -0.223207,
+        "NDTI": -0.394753,
+        "SWIR": 1.549528
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0311557722977,
+          12.668022299033193
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2016-11-15",
+        "year": 2016,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.601942,
+        "NDCI": 0.115546,
+        "TI": 4.046435,
+        "NDVI": -0.246241,
+        "NDTI": -0.386144,
+        "SWIR": 1.550223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.006466083535,
+          12.637680884888804
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2017-02-15",
+        "year": 2017,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.638848,
+        "NDCI": 0.07288,
+        "TI": 3.622181,
+        "NDVI": -0.262787,
+        "NDTI": -0.383943,
+        "SWIR": 1.550038
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04683610788157,
+          12.66726354144456
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2017-05-15",
+        "year": 2017,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.621428,
+        "NDCI": 0.072261,
+        "TI": 3.732228,
+        "NDVI": -0.239244,
+        "NDTI": -0.382853,
+        "SWIR": 1.550066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05389634484087,
+          12.645855552167637
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2017-08-15",
+        "year": 2017,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.574317,
+        "NDCI": 0.087134,
+        "TI": 4.750656,
+        "NDVI": -0.244652,
+        "NDTI": -0.391033,
+        "SWIR": 1.550122
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04725067658846,
+          12.63813972193382
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2017-11-15",
+        "year": 2017,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.62611,
+        "NDCI": 0.067835,
+        "TI": 3.736592,
+        "NDVI": -0.279555,
+        "NDTI": -0.390718,
+        "SWIR": 1.549705
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01115059202847,
+          12.671913483155999
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2018-02-15",
+        "year": 2018,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.639981,
+        "NDCI": 0.029419,
+        "TI": 3.417223,
+        "NDVI": -0.285652,
+        "NDTI": -0.389413,
+        "SWIR": 1.550163
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04164431013436,
+          12.68597727766993
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2018-05-15",
+        "year": 2018,
+        "quarter": "Q2",
+        "health_label": "recovering",
+        "NDWI": 0.620692,
+        "NDCI": 0.027141,
+        "TI": 3.651905,
+        "NDVI": -0.264013,
+        "NDTI": -0.387959,
+        "SWIR": 1.550015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.99573758080588,
+          12.625523497065698
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2018-08-15",
+        "year": 2018,
+        "quarter": "Q3",
+        "health_label": "degraded",
+        "NDWI": 0.576289,
+        "NDCI": 0.048312,
+        "TI": 4.433539,
+        "NDVI": -0.249687,
+        "NDTI": -0.391757,
+        "SWIR": 1.549577
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00056404987926,
+          12.665118689505402
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2018-11-15",
+        "year": 2018,
+        "quarter": "Q4",
+        "health_label": "recovering",
+        "NDWI": 0.619791,
+        "NDCI": 0.031819,
+        "TI": 3.449498,
+        "NDVI": -0.283136,
+        "NDTI": -0.393497,
+        "SWIR": 1.550442
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01221087104969,
+          12.675503255806394
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2019-02-15",
+        "year": 2019,
+        "quarter": "Q1",
+        "health_label": "recovering",
+        "NDWI": 0.62869,
+        "NDCI": 0.03411,
+        "TI": 3.542073,
+        "NDVI": -0.275749,
+        "NDTI": -0.390139,
+        "SWIR": 1.550237
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02317714527123,
+          12.632582347239158
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2019-05-15",
+        "year": 2019,
+        "quarter": "Q2",
+        "health_label": "degraded",
+        "NDWI": 0.611601,
+        "NDCI": 0.047936,
+        "TI": 3.758405,
+        "NDVI": -0.24566,
+        "NDTI": -0.389628,
+        "SWIR": 1.549984
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.00786706599445,
+          12.665977357313377
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2019-08-15",
+        "year": 2019,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.569135,
+        "NDCI": 0.055704,
+        "TI": 4.570532,
+        "NDVI": -0.251123,
+        "NDTI": -0.387071,
+        "SWIR": 1.549898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01217242698338,
+          12.660655412692144
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2019-11-15",
+        "year": 2019,
+        "quarter": "Q4",
+        "health_label": "degraded",
+        "NDWI": 0.615302,
+        "NDCI": 0.046299,
+        "TI": 3.59811,
+        "NDVI": -0.287695,
+        "NDTI": -0.388209,
+        "SWIR": 1.550178
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02387867615735,
+          12.667879984083843
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2020-02-15",
+        "year": 2020,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.64939,
+        "NDCI": -0.003722,
+        "TI": 3.092832,
+        "NDVI": -0.306009,
+        "NDTI": -0.390922,
+        "SWIR": 1.549976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02780516482768,
+          12.681594879273602
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2020-05-15",
+        "year": 2020,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.644721,
+        "NDCI": 0.003506,
+        "TI": 3.381873,
+        "NDVI": -0.277272,
+        "NDTI": -0.389685,
+        "SWIR": 1.54976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01814957733248,
+          12.676285163680443
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2020-08-15",
+        "year": 2020,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.601484,
+        "NDCI": 0.017396,
+        "TI": 4.354595,
+        "NDVI": -0.278593,
+        "NDTI": -0.394255,
+        "SWIR": 1.549932
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.99575618834784,
+          12.63710331052258
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2020-11-15",
+        "year": 2020,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.643917,
+        "NDCI": 0.00323,
+        "TI": 3.338699,
+        "NDVI": -0.300545,
+        "NDTI": -0.38686,
+        "SWIR": 1.550196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02145064063882,
+          12.656253435710669
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2021-02-15",
+        "year": 2021,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.665263,
+        "NDCI": -0.009347,
+        "TI": 3.143281,
+        "NDVI": -0.309144,
+        "NDTI": -0.387907,
+        "SWIR": 1.549653
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02574498281191,
+          12.629639820171075
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2021-05-15",
+        "year": 2021,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.667898,
+        "NDCI": -0.002217,
+        "TI": 3.264506,
+        "NDVI": -0.284455,
+        "NDTI": -0.384683,
+        "SWIR": 1.54996
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.98670687830482,
+          12.641802838484011
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2021-08-15",
+        "year": 2021,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.620075,
+        "NDCI": 0.011454,
+        "TI": 4.097223,
+        "NDVI": -0.279671,
+        "NDTI": -0.388758,
+        "SWIR": 1.550031
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02263233483941,
+          12.646555397840375
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2021-11-15",
+        "year": 2021,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.656045,
+        "NDCI": -0.016175,
+        "TI": 3.215508,
+        "NDVI": -0.317523,
+        "NDTI": -0.392259,
+        "SWIR": 1.550196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01316815180304,
+          12.689241173073482
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2022-02-15",
+        "year": 2022,
+        "quarter": "Q1",
+        "health_label": "healthy",
+        "NDWI": 0.661292,
+        "NDCI": -0.020443,
+        "TI": 3.182273,
+        "NDVI": -0.297878,
+        "NDTI": -0.39079,
+        "SWIR": 1.549406
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02251535628977,
+          12.664332850563529
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2022-05-15",
+        "year": 2022,
+        "quarter": "Q2",
+        "health_label": "healthy",
+        "NDWI": 0.67161,
+        "NDCI": -0.007895,
+        "TI": 3.456671,
+        "NDVI": -0.285723,
+        "NDTI": -0.39604,
+        "SWIR": 1.550101
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.03972467604653,
+          12.630192475709995
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2022-08-15",
+        "year": 2022,
+        "quarter": "Q3",
+        "health_label": "healthy",
+        "NDWI": 0.624176,
+        "NDCI": 0.009343,
+        "TI": 4.196291,
+        "NDVI": -0.274443,
+        "NDTI": -0.395986,
+        "SWIR": 1.550201
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02933853760669,
+          12.634411473778718
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2022-11-15",
+        "year": 2022,
+        "quarter": "Q4",
+        "health_label": "healthy",
+        "NDWI": 0.655883,
+        "NDCI": -0.005195,
+        "TI": 3.265189,
+        "NDVI": -0.306142,
+        "NDTI": -0.383869,
+        "SWIR": 1.549955
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02555397832678,
+          12.65746733345409
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2023-02-15",
+        "year": 2023,
+        "quarter": "Q1",
+        "health_label": "degraded",
+        "NDWI": 0.620521,
+        "NDCI": 0.048303,
+        "TI": 3.602612,
+        "NDVI": -0.263513,
+        "NDTI": -0.389069,
+        "SWIR": 1.550203
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.99940891578476,
+          12.6319932739318
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2023-05-15",
+        "year": 2023,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.606718,
+        "NDCI": 0.065585,
+        "TI": 3.769039,
+        "NDVI": -0.237984,
+        "NDTI": -0.391662,
+        "SWIR": 1.550245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02972261289392,
+          12.671210601571424
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2023-08-15",
+        "year": 2023,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.575595,
+        "NDCI": 0.079545,
+        "TI": 4.639603,
+        "NDVI": -0.240324,
+        "NDTI": -0.386045,
+        "SWIR": 1.549794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.01022406812565,
+          12.642632732237105
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2023-11-15",
+        "year": 2023,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.615231,
+        "NDCI": 0.054882,
+        "TI": 3.779283,
+        "NDVI": -0.257082,
+        "NDTI": -0.389789,
+        "SWIR": 1.550119
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.05022809130112,
+          12.632355833933321
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2024-02-15",
+        "year": 2024,
+        "quarter": "Q1",
+        "health_label": "stressed",
+        "NDWI": 0.633172,
+        "NDCI": 0.061143,
+        "TI": 3.481823,
+        "NDVI": -0.278175,
+        "NDTI": -0.386265,
+        "SWIR": 1.549641
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0196203054617,
+          12.64779699430405
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2024-05-15",
+        "year": 2024,
+        "quarter": "Q2",
+        "health_label": "stressed",
+        "NDWI": 0.618275,
+        "NDCI": 0.051078,
+        "TI": 3.714186,
+        "NDVI": -0.265815,
+        "NDTI": -0.392181,
+        "SWIR": 1.549836
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.04711194371863,
+          12.683786148134471
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2024-08-15",
+        "year": 2024,
+        "quarter": "Q3",
+        "health_label": "stressed",
+        "NDWI": 0.579053,
+        "NDCI": 0.055873,
+        "TI": 4.652228,
+        "NDVI": -0.260888,
+        "NDTI": -0.391152,
+        "SWIR": 1.550005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.02460558917842,
+          12.681205912427666
+        ]
+      },
+      "properties": {
+        "site": "north_button",
+        "date": "2024-11-15",
+        "year": 2024,
+        "quarter": "Q4",
+        "health_label": "stressed",
+        "NDWI": 0.614405,
+        "NDCI": 0.060975,
+        "TI": 3.623619,
+        "NDVI": -0.270132,
+        "NDTI": -0.388615,
+        "SWIR": 1.55001
+      }
+    }
+  ]
+}
